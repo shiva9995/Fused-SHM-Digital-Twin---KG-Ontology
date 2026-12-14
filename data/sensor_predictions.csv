@@ -1,0 +1,41 @@
+record_id,source,model_name,uq_method,timestamp,true_state,pred_state,pred_description,confidence,data_quality,uncertainty,reliability,n_windows,prediction_set,set_size,entropy,margin,epistemic_std,p_state0,p_state1,p_state2,p_state3,p_state4
+Sensor_0001,Accel_Array,random_forest,ensemble,2026-12-13T21:11:09,0,0,Undamaged,0.5074,1.0,0.7131,0.2869,10,,,0.6626,0.1652,0.1642,0.5074,0.3423,0.1312,0.0103,0.0089
+Sensor_0002,Accel_Array,random_forest,ensemble,2026-12-13T21:11:19,0,0,Undamaged,0.6214,1.0,0.5933,0.4067,10,,,0.5295,0.3018,0.1489,0.6214,0.3197,0.0522,0.0043,0.0024
+Sensor_0003,Accel_Array,random_forest,ensemble,2026-12-13T21:11:29,0,0,Undamaged,0.6074,1.0,0.6073,0.3927,10,,,0.5437,0.2822,0.1502,0.6074,0.3252,0.0612,0.0042,0.0021
+Sensor_0004,Accel_Array,random_forest,ensemble,2026-12-13T21:11:39,0,0,Undamaged,0.5122,1.0,0.69,0.31,10,,,0.6267,0.1457,0.1504,0.5122,0.3665,0.111,0.0049,0.0053
+Sensor_0005,Accel_Array,random_forest,ensemble,2026-12-13T21:11:49,0,0,Undamaged,0.5533,1.0,0.6482,0.3518,10,,,0.5708,0.1829,0.1471,0.5533,0.3704,0.0698,0.0039,0.0027
+Sensor_0006,Accel_Array,random_forest,ensemble,2026-12-13T21:11:59,0,0,Undamaged,0.6254,1.0,0.5886,0.4114,10,,,0.5815,0.4042,0.1489,0.6254,0.2212,0.1493,0.0031,0.0009
+Sensor_0007,Accel_Array,random_forest,ensemble,2026-12-13T21:12:09,0,0,Undamaged,0.4443,1.0,0.7319,0.2681,10,,,0.6792,0.0835,0.1467,0.4443,0.3607,0.1851,0.0055,0.0045
+Sensor_0008,Accel_Array,random_forest,ensemble,2026-12-13T21:12:19,0,0,Undamaged,0.6389,1.0,0.5912,0.4088,10,,,0.5538,0.3508,0.1495,0.6389,0.2882,0.0534,0.0114,0.0081
+Sensor_0009,Accel_Array,random_forest,ensemble,2026-12-13T21:14:29,1,1,All braces story 1 broken,0.5095,1.0,0.703,0.297,10,,,0.6243,0.121,0.1589,0.3885,0.5095,0.0834,0.0094,0.0091
+Sensor_0010,Accel_Array,random_forest,ensemble,2026-12-13T21:14:39,1,0,Undamaged,0.4746,1.0,0.7013,0.2987,10,,,0.5662,0.0147,0.1532,0.4746,0.4599,0.0603,0.0029,0.0023
+Sensor_0011,Accel_Array,random_forest,ensemble,2026-12-13T21:14:49,1,1,All braces story 1 broken,0.5462,1.0,0.6559,0.3441,10,,,0.598,0.2032,0.1473,0.343,0.5462,0.1064,0.002,0.0024
+Sensor_0012,Accel_Array,random_forest,ensemble,2026-12-13T21:14:59,1,1,All braces story 1 broken,0.4248,1.0,0.7432,0.2568,10,,,0.6654,0.0098,0.1418,0.415,0.4248,0.1488,0.0053,0.0061
+Sensor_0013,Accel_Array,random_forest,ensemble,2026-12-13T21:15:09,1,1,All braces story 1 broken,0.627,1.0,0.5846,0.4154,10,,,0.5258,0.3111,0.1438,0.3159,0.627,0.05,0.0046,0.0025
+Sensor_0014,Accel_Array,random_forest,ensemble,2026-12-13T21:15:19,1,1,All braces story 1 broken,0.5024,1.0,0.6922,0.3078,10,,,0.6147,0.1138,0.1488,0.3887,0.5024,0.1007,0.0049,0.0033
+Sensor_0015,Accel_Array,random_forest,ensemble,2026-12-13T21:15:29,1,1,All braces story 1 broken,0.5101,1.0,0.6943,0.3057,10,,,0.6307,0.1504,0.1551,0.3597,0.5101,0.1212,0.0044,0.0044
+Sensor_0016,Accel_Array,random_forest,ensemble,2026-12-13T21:15:39,1,1,All braces story 1 broken,0.4821,1.0,0.7183,0.2817,10,,,0.6075,0.0465,0.1606,0.4356,0.4821,0.0628,0.0113,0.0083
+Sensor_0017,Accel_Array,random_forest,ensemble,2026-12-13T21:17:49,2,2,All braces story 1+3 broken,0.834,1.0,0.3775,0.6225,10,,,0.3853,0.7467,0.136,0.0872,0.0603,0.834,0.0089,0.0096
+Sensor_0018,Accel_Array,random_forest,ensemble,2026-12-13T21:17:59,2,2,All braces story 1+3 broken,0.8524,1.0,0.3432,0.6568,10,,,0.3365,0.7729,0.1335,0.0795,0.0631,0.8524,0.0024,0.0025
+Sensor_0019,Accel_Array,random_forest,ensemble,2026-12-13T21:18:09,2,2,All braces story 1+3 broken,0.8207,1.0,0.3862,0.6138,10,,,0.3867,0.7267,0.1387,0.0786,0.094,0.8207,0.0033,0.0034
+Sensor_0020,Accel_Array,random_forest,ensemble,2026-12-13T21:18:19,2,2,All braces story 1+3 broken,0.7689,1.0,0.447,0.553,10,,,0.4521,0.629,0.137,0.1399,0.0832,0.7689,0.0026,0.0054
+Sensor_0021,Accel_Array,random_forest,ensemble,2026-12-13T21:18:29,2,2,All braces story 1+3 broken,0.7631,1.0,0.4759,0.5241,10,,,0.4578,0.621,0.1666,0.142,0.0879,0.7631,0.0043,0.0027
+Sensor_0022,Accel_Array,random_forest,ensemble,2026-12-13T21:18:39,2,2,All braces story 1+3 broken,0.8666,1.0,0.3203,0.6797,10,,,0.3153,0.8013,0.1287,0.0653,0.0627,0.8666,0.0037,0.0017
+Sensor_0023,Accel_Array,random_forest,ensemble,2026-12-13T21:18:49,2,2,All braces story 1+3 broken,0.8569,1.0,0.3481,0.6519,10,,,0.3383,0.7787,0.1407,0.0544,0.0783,0.8569,0.0068,0.0037
+Sensor_0024,Accel_Array,random_forest,ensemble,2026-12-13T21:18:59,2,2,All braces story 1+3 broken,0.8232,1.0,0.3886,0.6114,10,,,0.4063,0.7403,0.1345,0.0726,0.0829,0.8232,0.011,0.0103
+Sensor_0025,Accel_Array,random_forest,ensemble,2026-12-13T21:21:09,3,3,1 brace story 1 broken,0.5068,1.0,0.6647,0.3353,10,,,0.5265,0.0462,0.1442,0.0106,0.0067,0.0154,0.5068,0.4606
+Sensor_0026,Accel_Array,random_forest,ensemble,2026-12-13T21:21:19,3,3,1 brace story 1 broken,0.5092,1.0,0.6364,0.3636,10,,,0.4483,0.0229,0.1489,0.0028,0.0002,0.0014,0.5092,0.4864
+Sensor_0027,Accel_Array,random_forest,ensemble,2026-12-13T21:21:29,3,3,1 brace story 1 broken,0.4938,1.0,0.6745,0.3255,10,,,0.5054,0.0112,0.1565,0.0114,0.0061,0.0061,0.4938,0.4826
+Sensor_0028,Accel_Array,random_forest,ensemble,2026-12-13T21:21:39,3,3,1 brace story 1 broken,0.5037,1.0,0.6767,0.3233,10,,,0.5251,0.0391,0.1574,0.0124,0.0073,0.0121,0.5037,0.4646
+Sensor_0029,Accel_Array,random_forest,ensemble,2026-12-13T21:21:49,3,3,1 brace story 1 broken,0.5527,1.0,0.6213,0.3787,10,,,0.4694,0.1173,0.1523,0.0041,0.005,0.0029,0.5527,0.4354
+Sensor_0030,Accel_Array,random_forest,ensemble,2026-12-13T21:21:59,3,3,1 brace story 1 broken,0.5057,1.0,0.6643,0.3357,10,,,0.491,0.0295,0.1595,0.0076,0.0039,0.0066,0.5057,0.4762
+Sensor_0031,Accel_Array,random_forest,ensemble,2026-12-13T21:22:09,3,3,1 brace story 1 broken,0.5012,1.0,0.6789,0.3211,10,,,0.5386,0.04,0.152,0.0117,0.0094,0.0165,0.5012,0.4612
+Sensor_0032,Accel_Array,random_forest,ensemble,2026-12-13T21:22:19,3,3,1 brace story 1 broken,0.5072,1.0,0.649,0.351,10,,,0.4725,0.0263,0.1508,0.0071,0.0025,0.0023,0.5072,0.4809
+Sensor_0033,Accel_Array,random_forest,ensemble,2026-12-13T21:24:29,4,4,1 brace story 1+3 broken,0.5511,1.0,0.6195,0.3805,10,,,0.4697,0.1141,0.1486,0.0052,0.0037,0.0031,0.437,0.5511
+Sensor_0034,Accel_Array,random_forest,ensemble,2026-12-13T21:24:39,4,4,1 brace story 1+3 broken,0.6043,1.0,0.5802,0.4198,10,,,0.4261,0.2106,0.1628,0.0008,0.0002,0.001,0.3937,0.6043
+Sensor_0035,Accel_Array,random_forest,ensemble,2026-12-13T21:24:49,4,4,1 brace story 1+3 broken,0.5452,1.0,0.6419,0.3581,10,,,0.502,0.1145,0.1565,0.0128,0.0068,0.0046,0.4306,0.5452
+Sensor_0036,Accel_Array,random_forest,ensemble,2026-12-13T21:24:59,4,4,1 brace story 1+3 broken,0.5298,1.0,0.6306,0.3694,10,,,0.4628,0.0687,0.1497,0.0045,0.0014,0.0032,0.4612,0.5298
+Sensor_0037,Accel_Array,random_forest,ensemble,2026-12-13T21:25:09,4,4,1 brace story 1+3 broken,0.5098,1.0,0.6847,0.3153,10,,,0.5707,0.0726,0.1515,0.0217,0.0152,0.0161,0.4372,0.5098
+Sensor_0038,Accel_Array,random_forest,ensemble,2026-12-13T21:25:19,4,4,1 brace story 1+3 broken,0.565,1.0,0.623,0.377,10,,,0.4601,0.1397,0.1686,0.0036,0.0011,0.005,0.4253,0.565
+Sensor_0039,Accel_Array,random_forest,ensemble,2026-12-13T21:25:29,4,4,1 brace story 1+3 broken,0.5426,1.0,0.6315,0.3685,10,,,0.4746,0.0987,0.1548,0.003,0.0031,0.0073,0.4439,0.5426
+Sensor_0040,Accel_Array,random_forest,ensemble,2026-12-13T21:25:39,4,4,1 brace story 1+3 broken,0.564,1.0,0.6172,0.3828,10,,,0.481,0.1449,0.1502,0.0067,0.0075,0.0028,0.419,0.564

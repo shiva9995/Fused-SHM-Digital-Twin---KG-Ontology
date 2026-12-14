@@ -1,0 +1,106 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix shm: <http://www.semanticweb.org/zsamadib/shm-dt#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+shm:CA_Story1_Braces_Sensor_0040 a shm:ConcerningAssessment,
+        shm:ForecastAssessment ;
+    shm:assessesComponent shm:Story1_Braces ;
+    shm:hasConditionState shm:Moderate ;
+    shm:isSupportedByEvidence shm:SensorReport_Sensor_0040 .
+
+shm:CA_Story3_Braces_Sensor_0040 a shm:ConcerningAssessment,
+        shm:ForecastAssessment ;
+    shm:assessesComponent shm:Story3_Braces ;
+    shm:hasConditionState shm:Moderate ;
+    shm:isSupportedByEvidence shm:SensorReport_Sensor_0040 .
+
+shm:Fair a shm:ConditionState ;
+    shm:hasOrdinalRank "2"^^xsd:int .
+
+shm:Good a shm:ConditionState ;
+    shm:hasOrdinalRank "1"^^xsd:int .
+
+shm:Poor a shm:ConditionState ;
+    shm:hasOrdinalRank "4"^^xsd:int .
+
+shm:Rec_Story1_Braces_auto a shm:Recommendation,
+        shm:RequestAdditionalEvidence ;
+    shm:hasBeliefScore "0.128"^^xsd:float ;
+    shm:hasConflictMass "0.0"^^xsd:float ;
+    shm:hasFusedRank "1.51"^^xsd:float ;
+    shm:hasFusionMethod "dempster_shafer" .
+
+shm:Rec_Story3_Braces_auto a shm:ManualReview,
+        shm:Recommendation ;
+    shm:hasBeliefScore "0.128"^^xsd:float ;
+    shm:hasConflictMass "0.0"^^xsd:float ;
+    shm:hasFusedRank "1.51"^^xsd:float ;
+    shm:hasFusionMethod "dempster_shafer" .
+
+shm:Severe a shm:ConditionState ;
+    shm:hasOrdinalRank "5"^^xsd:int .
+
+shm:StaleEvidence a owl:Class .
+
+shm:hasBeliefScore a owl:DatatypeProperty .
+
+shm:hasConflictMass a owl:DatatypeProperty .
+
+shm:hasDamageEstimationMethod a owl:DatatypeProperty .
+
+shm:hasDamageScore a owl:DatatypeProperty .
+
+shm:hasEvidenceAgeDays a owl:DatatypeProperty .
+
+shm:hasFusedRank a owl:DatatypeProperty .
+
+shm:hasFusionMethod a owl:DatatypeProperty .
+
+shm:hasModelName a owl:DatatypeProperty .
+
+shm:hasTimestamp a owl:DatatypeProperty .
+
+shm:hasUQMethod a owl:DatatypeProperty .
+
+shm:hasUncertaintyScore a owl:DatatypeProperty .
+
+shm:sourceType a owl:DatatypeProperty .
+
+shm:High a shm:CriticalityLevel .
+
+shm:Rel_Sensor_0040_Story1_Braces a shm:EvidenceReliability,
+        shm:HighUncertaintyEvidence,
+        shm:LowReliabilityEvidence ;
+    shm:hasEvidenceAgeDays "8.225087962962963e-05"^^xsd:float ;
+    shm:hasReliabilityScore "0.3828"^^xsd:float ;
+    shm:hasUQMethod "ensemble" ;
+    shm:hasUncertaintyScore "0.6172"^^xsd:float .
+
+shm:Rel_Sensor_0040_Story3_Braces a shm:EvidenceReliability,
+        shm:HighUncertaintyEvidence,
+        shm:LowReliabilityEvidence ;
+    shm:hasEvidenceAgeDays "8.225087962962963e-05"^^xsd:float ;
+    shm:hasReliabilityScore "0.3828"^^xsd:float ;
+    shm:hasUQMethod "ensemble" ;
+    shm:hasUncertaintyScore "0.6172"^^xsd:float .
+
+shm:Story1_Braces a shm:Component,
+        shm:CriticalComponent ;
+    shm:hasCriticalityLevel shm:High .
+
+shm:Story3_Braces a shm:Component .
+
+shm:HighUncertaintyEvidence a owl:Class .
+
+shm:Moderate a shm:ConditionState ;
+    shm:hasOrdinalRank "3"^^xsd:int .
+
+shm:SensorReport_Sensor_0040 a shm:EvidenceReport ;
+    shm:hasEvidenceReliability shm:Rel_Sensor_0040_Story1_Braces,
+        shm:Rel_Sensor_0040_Story3_Braces ;
+    shm:hasModelName "random_forest" ;
+    shm:hasTimestamp "2026-12-13T21:20:44"^^xsd:dateTime ;
+    shm:sourceType "sensor" ;
+    prov:wasGeneratedBy shm:Run_Sensor_0040 .
+

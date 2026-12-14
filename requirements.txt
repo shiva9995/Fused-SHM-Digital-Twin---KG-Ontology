@@ -1,0 +1,8 @@
+rdflib>=7.0
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+opencv-python-headless>=4.9
+streamlit>=1.35
+joblib>=1.3

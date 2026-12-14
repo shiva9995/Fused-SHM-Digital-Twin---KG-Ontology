@@ -1,0 +1,4 @@
+@prefix shm: <http://www.semanticweb.org/zsamadib/shm-dt#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+shm:Story1_Braces shm:hasCriticalityLevel shm:High .
+shm:High a shm:CriticalityLevel .

@@ -1,0 +1,5 @@
+record_id,source,file,component,detector,damage_score,timestamp,crack_pixel_fraction,pred_state,uncertainty,reliability,blur_laplacian_var,sharpness,is_blurry,brightness,exposure,contrast,noise_score,resolution_score,saturation_score
+Image_frame_00816,Image_Inspection,frame_00816.jpg,Braced_Frame,blackhat_otsu,0.1579,2026-06-28T22:47:44,0.00515,Good,0.6313,0.346,3.78,0.339,True,0.444,0.86,0.558,1.0,1.0,1.0
+Image_frame_00972,Image_Inspection,frame_00972.jpg,Braced_Frame,blackhat_otsu,0.3747,2026-06-28T22:48:55,0.01409,Fair,0.7211,0.29,3.95,0.347,True,0.329,0.571,0.279,1.0,1.0,1.0
+Image_frame_01140,Image_Inspection,frame_01140.png,Braced_Frame,blackhat_otsu,0.1223,2026-06-28T20:55:33,0.00391,Good,0.1341,0.904,548.5,1.0,False,0.372,0.68,0.957,0.922,1.0,0.834
+Image_frame_01248,Image_Inspection,frame_01248.png,Braced_Frame,blackhat_otsu,0.5126,2026-06-28T20:55:36,0.02156,Moderate,0.0989,0.9126,226.41,1.0,False,0.612,0.721,0.937,1.0,1.0,0.722
